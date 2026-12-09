@@ -1,7 +1,27 @@
 {
- "generatedAt": "2026-12-02T06:07:16Z",
+ "generatedAt": "2026-12-09T06:06:02Z",
  "durataStimataS": 10800,
  "events": [
+  {
+   "id": "titled-tuesday-blitz-december-08-2026-31257352",
+   "date": "2026-12-08",
+   "start": 1796745600,
+   "finish": null,
+   "rounds": 11,
+   "played": 234,
+   "total": 392,
+   "h2h": 117
+  },
+  {
+   "id": "titled-tuesday-blitz-december-01-2026-31245474",
+   "date": "2026-12-01",
+   "start": 1796140800,
+   "finish": 1796148769,
+   "rounds": 11,
+   "played": 276,
+   "total": 439,
+   "h2h": 154
+  },
   {
    "id": "titled-tuesday-blitz-november-24-2026-31235151",
    "date": "2026-11-24",
