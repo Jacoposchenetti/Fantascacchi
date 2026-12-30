@@ -1,7 +1,17 @@
 {
- "generatedAt": "2026-12-23T06:04:38Z",
+ "generatedAt": "2026-12-30T06:04:43Z",
  "durataStimataS": 10800,
  "events": [
+  {
+   "id": "titled-tuesday-blitz-december-29-2026-31338340",
+   "date": "2026-12-29",
+   "start": 1798560000,
+   "finish": 1798567937,
+   "rounds": 11,
+   "played": 302,
+   "total": 463,
+   "h2h": 49
+  },
   {
    "id": "titled-tuesday-blitz-december-22-2026-31303888",
    "date": "2026-12-22",
